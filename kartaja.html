@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kartaja Export — Mini Case Study — Oubay Hamzaoui</title>
+  <meta name="description" content="Mini case study: Kartaja Export — a multilingual B2B platform for premium Tunisian olive oil and Deglet Nour dates, built by Oubay Hamzaoui." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Archivo:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/case-study-editorial.css" />
+  <link rel="icon" href="assets/favicon.png?v=2" type="image/png" />
+  <script>document.documentElement.classList.add("has-js");</script>
+</head>
+<body>
+  <div class="progress" data-case-progress aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="index.html#work" class="nav__brand" aria-label="Back to Oubay's portfolio">oubay<i>.</i>dev</a>
+    <nav class="nav__links" aria-label="Case study chapters">
+      <a href="#brief">brief</a>
+      <a href="#build">build</a>
+    </nav>
+    <a href="https://kartajaexport.com/en" target="_blank" rel="noopener" class="nav__live"><span class="nav__pulse" aria-hidden="true"></span>kartajaexport.com</a>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="kicker reveal"><span class="kicker__rule"></span>mini case study · B2B export platform · 2026</p>
+
+        <h1 class="hero__title">
+          <span class="reveal d1">Sell the origin,</span>
+          <span class="reveal d2">prove the <em>operation</em><i>.</i></span>
+        </h1>
+
+        <div class="hero__row reveal d3">
+          <p class="hero__lede">Kartaja Export is a multilingual digital showroom for premium Tunisian olive oil and Deglet Nour dates — turning origin, grades, certifications and logistics into buyer confidence, in five languages.</p>
+          <div class="hero__cta">
+            <a href="https://kartajaexport.com/en" target="_blank" rel="noopener" class="btn btn--ink">View live platform <span>↗</span></a>
+            <a href="https://github.com/oubayhamzaoui5/kartaja" target="_blank" rel="noopener" class="btn btn--line">Source on GitHub <span>↗</span></a>
+          </div>
+        </div>
+
+        <dl class="hero__meta reveal d4">
+          <div><dt>market</dt><dd>International B2B</dd></div>
+          <div><dt>products</dt><dd>Olive oil · Dates</dd></div>
+          <div><dt>stack</dt><dd>Next.js · TypeScript</dd></div>
+          <div><dt>status</dt><dd class="hero__status"><span></span>live in production</dd></div>
+        </dl>
+      </div>
+
+      <figure class="hero__shot reveal d5">
+        <div class="frame">
+          <div class="frame__bar"><span></span><span></span><span></span><b>kartajaexport.com/en — home</b></div>
+          <div class="frame__open">
+            <img src="assets/project-kartaja.png" alt="Kartaja Export home page with Mediterranean green and gold identity" />
+          </div>
+        </div>
+        <figcaption>The English experience — provenance first, specifications one scroll away.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ 01 · BRIEF ============ -->
+    <section class="chapter" id="brief">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">01</span>
+        <div><p class="chapter__label">the brief</p><h2>Two products.<br />Five languages.</h2></div>
+      </header>
+
+      <div class="chapter__body">
+        <div class="prose reveal">
+          <p class="prose__big">International food buyers need more than an attractive product: <strong>origin, grades, formats, certifications, pallet data and shipping terms</strong> — plus a reliable route to request a quote. The site keeps the premium Tunisian story while carrying that technical depth.</p>
+        </div>
+
+        <ol class="flow reveal" aria-label="Buyer journey">
+          <li><b>Land</b><p>Pick a language, choose a product family</p></li>
+          <li><b>Story</b><p>Origin, grade and brand positioning</p></li>
+          <li><b>Proof</b><p>Specifications, certifications, logistics</p></li>
+          <li><b>Act</b><p>Download the catalog or request a quote</p></li>
+        </ol>
+
+        <p class="note reveal">Each product lives in its own visual world: <strong>Golden Aura</strong> in deep olive greens and gold, <strong>Oasis Gold</strong> in warm desert neutrals — same buyer-oriented information architecture underneath.</p>
+
+        <div class="duo">
+          <figure class="duo__item reveal">
+            <div class="frame">
+              <div class="frame__bar"><span></span><span></span><span></span><b>golden aura · olive oil</b></div>
+              <div class="frame__open">
+                <img src="assets/kartaja/olive-oil.png" alt="Golden Aura olive-oil product page featuring a bottle and product story" loading="lazy" />
+              </div>
+            </div>
+            <figcaption><b>Golden Aura</b> purity, certifications, formats and export documentation</figcaption>
+          </figure>
+          <figure class="duo__item duo__item--push reveal">
+            <div class="frame">
+              <div class="frame__bar"><span></span><span></span><span></span><b>oasis gold · deglet nour</b></div>
+              <div class="frame__open">
+                <img src="assets/kartaja/dates.png" alt="Oasis Gold Deglet Nour dates page with export packaging" loading="lazy" />
+              </div>
+            </div>
+            <figcaption><b>Oasis Gold</b> origin, packaging, technical values and worldwide logistics</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 · BUILD ============ -->
+    <section class="chapter" id="build">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">02</span>
+        <div><p class="chapter__label">the build</p><h2>Localized by route,<br />structured for search.</h2></div>
+      </header>
+
+      <div class="chapter__body">
+        <div class="outcome">
+          <div class="prose reveal">
+            <p class="prose__big"><strong>Next.js statically generates every locale</strong> — English, Français, Español, Italiano, 中文 — each route carrying localized metadata and Product / Breadcrumb JSON-LD.</p>
+            <p>I built the responsive front end and product architecture across the multilingual experience: motion with Framer Motion, technical product displays, catalog downloads, and a Nodemailer-backed contact and quote pipeline.</p>
+          </div>
+          <div class="outcome__stats">
+            <div class="reveal"><strong>5</strong><span>localized language routes</span></div>
+            <div class="reveal"><strong>2</strong><span>dedicated product journeys</span></div>
+            <div class="reveal"><strong>1</strong><span>quote path from every decision point</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta">
+      <div class="cta__inner reveal">
+        <p class="kicker kicker--dark"><span class="kicker__rule"></span>international trade, digital-first</p>
+        <h2>Explore the platform,<br />inspect the build.</h2>
+        <p>Browse Kartaja in English, walk both export product journeys, then read the localized Next.js architecture on GitHub.</p>
+        <div class="cta__actions">
+          <a href="https://kartajaexport.com/en" target="_blank" rel="noopener" class="btn btn--paper">Visit Kartaja Export <span>↗</span></a>
+          <a href="https://github.com/oubayhamzaoui5/kartaja" target="_blank" rel="noopener" class="btn btn--ghost">View GitHub repository <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a href="index.html#work">← back to featured projects</a>
+    <p>Kartaja Export mini case study · Oubay Hamzaoui · 2026</p>
+    <a href="#top" data-to-top>back to top ↑</a>
+  </footer>
+
+  <script src="js/case-study.js"></script>
+</body>
+</html>

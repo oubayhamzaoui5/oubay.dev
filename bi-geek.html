@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BI GEEK — Case Study — Oubay Hamzaoui</title>
+  <meta name="description" content="Case study: designing and shipping BI GEEK, a production training-operations platform — public catalog, enrollment pipeline, cohorts, live sessions, attendance and assignments." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Archivo:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/case-study-editorial.css" />
+  <link rel="icon" href="assets/favicon.png?v=2" type="image/png" />
+  <script>document.documentElement.classList.add("has-js");</script>
+</head>
+<body>
+  <div class="progress" data-case-progress aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="index.html#work" class="nav__brand" aria-label="Back to Oubay's portfolio">oubay<i>.</i>dev</a>
+    <nav class="nav__links" aria-label="Case study chapters">
+      <a href="#problem">problem</a>
+      <a href="#solution">solution</a>
+      <a href="#workspaces">workspaces</a>
+      <a href="#system">system</a>
+      <a href="#outcome">outcome</a>
+    </nav>
+    <a href="https://bi-geek.net" target="_blank" rel="noopener" class="nav__live"><span class="nav__pulse" aria-hidden="true"></span>bi-geek.net</a>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="kicker reveal"><span class="kicker__rule"></span>case study · final-year project · 2025—2026</p>
+
+        <h1 class="hero__title">
+          <span class="reveal d1">Running a training</span>
+          <span class="reveal d2">center on <em>one</em></span>
+          <span class="reveal d3">platform<i>.</i></span>
+        </h1>
+
+        <div class="hero__row reveal d4">
+          <p class="hero__lede">BI GEEK replaced the spreadsheets, forms, inboxes and shared drives behind a real Tunisian tech training center with a single production system — from public discovery to enrollment, cohorts, live sessions, attendance and assignments.</p>
+          <div class="hero__cta">
+            <a href="https://bi-geek.net" target="_blank" rel="noopener" class="btn btn--ink">Visit live platform <span>↗</span></a>
+            <a href="assets/rapport_pfe.pdf" target="_blank" rel="noopener" class="btn btn--line">PFE report · PDF <span>↗</span></a>
+          </div>
+        </div>
+
+        <dl class="hero__meta reveal d5">
+          <div><dt>role</dt><dd>Design · full-stack · deployment</dd></div>
+          <div><dt>team</dt><dd>2 developers, Scrum</dd></div>
+          <div><dt>timeline</dt><dd>16 weeks · 5 sprints</dd></div>
+          <div><dt>client</dt><dd>BI Geek × ISAMM</dd></div>
+          <div><dt>status</dt><dd class="hero__status"><span></span>live in production</dd></div>
+        </dl>
+      </div>
+
+      <figure class="hero__shot reveal d6">
+        <div class="frame">
+          <div class="frame__bar"><span></span><span></span><span></span><b>bi-geek.net — public home</b></div>
+          <div class="frame__open">
+            <img src="assets/bi-geek/home.webp" alt="BI GEEK public home page — hero, featured bootcamp and catalog entry" />
+          </div>
+        </div>
+        <figcaption>The public storefront — the first thing a future student meets.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>catalog</span><i>✳</i><span>enrollment</span><i>✳</i><span>cohorts</span><i>✳</i><span>live sessions</span><i>✳</i><span>attendance</span><i>✳</i><span>assignments</span><i>✳</i><span>notifications</span><i>✳</i><span>statistics</span><i>✳</i>
+        <span>catalog</span><i>✳</i><span>enrollment</span><i>✳</i><span>cohorts</span><i>✳</i><span>live sessions</span><i>✳</i><span>attendance</span><i>✳</i><span>assignments</span><i>✳</i><span>notifications</span><i>✳</i><span>statistics</span><i>✳</i>
+      </div>
+    </div>
+
+    <!-- ============ 01 · PROBLEM ============ -->
+    <section class="chapter" id="problem">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">01</span>
+        <div><p class="chapter__label">the problem</p><h2>The training worked.<br />The tooling didn't.</h2></div>
+      </header>
+
+      <div class="chapter__body">
+        <div class="prose reveal">
+          <p class="prose__big">BI Geek ran courses and instructor-led bootcamps for hundreds of learners — coordinated through <strong>Google Forms, spreadsheets, email threads, private messages, Drive folders and calendar invites</strong>.</p>
+          <p>At a small scale, that patchwork held. But with several cohorts, instructors and learning paths active at once, every basic question — <em>who enrolled? which group? when is the next session? who attended?</em> — meant hunting across disconnected tools. Each manual copy between them risked losing a student's real status.</p>
+        </div>
+
+        <ul class="pains">
+          <li class="reveal"><b>Enrollment</b><p>Requests collected in forms, tracked in spreadsheets, confirmed over email — no single pipeline, no single truth.</p></li>
+          <li class="reveal"><b>Attendance</b><p>Presence confirmed manually by admins on the students' behalf, instead of by the students themselves.</p></li>
+          <li class="reveal"><b>Instructors</b><p>No dedicated workspace — groups, agendas, resources and corrections scattered across messages and files.</p></li>
+          <li class="reveal"><b>Traceability</b><p>Duplication and human error grew with every cohort; operational data had no controlled, persistent home.</p></li>
+        </ul>
+
+        <aside class="research reveal">
+          <p class="research__label">Why not an off-the-shelf LMS?</p>
+          <p class="research__intro">Before writing code we benchmarked four mature platforms against BI Geek's actual workflow. Each solved part of the problem — none covered the operating model.</p>
+          <div class="research__table" role="table" aria-label="LMS comparison against BI Geek needs">
+            <div class="research__row research__row--head" role="row">
+              <span role="columnheader">need</span><span role="columnheader">Moodle</span><span role="columnheader">Classroom</span><span role="columnheader">Canvas</span><span role="columnheader">Teams</span><span role="columnheader" class="is-us">BI GEEK</span>
+            </div>
+            <div class="research__row" role="row"><span>Public training catalog</span><span data-v="~">partial</span><span data-v="x">no</span><span data-v="~">partial</span><span data-v="x">no</span><span class="is-us" data-v="y">yes</span></div>
+            <div class="research__row" role="row"><span>Enrollment pipeline</span><span data-v="~">plugin</span><span data-v="x">no</span><span data-v="~">partial</span><span data-v="x">no</span><span class="is-us" data-v="y">yes</span></div>
+            <div class="research__row" role="row"><span>Cohort &amp; bootcamp model</span><span data-v="~">partial</span><span data-v="~">classes</span><span data-v="~">partial</span><span data-v="~">teams</span><span class="is-us" data-v="y">yes</span></div>
+            <div class="research__row" role="row"><span>Training-center dashboard</span><span data-v="~">custom</span><span data-v="x">no</span><span data-v="~">custom</span><span data-v="~">limited</span><span class="is-us" data-v="y">yes</span></div>
+            <div class="research__row" role="row"><span>Push notifications</span><span data-v="~">plugin</span><span data-v="~">limited</span><span data-v="~">limited</span><span data-v="~">app</span><span class="is-us" data-v="y">yes</span></div>
+          </div>
+          <p class="research__verdict">Verdict: too generic, too heavy, or too narrow. BI Geek needed a <strong>custom platform shaped around its own operating model</strong> — so we built one.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ 02 · SOLUTION ============ -->
+    <section class="chapter" id="solution">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">02</span>
+        <div><p class="chapter__label">the solution</p><h2>One pipeline, from<br />stranger to student.</h2></div>
+      </header>
+
+      <div class="chapter__body">
+        <div class="prose reveal">
+          <p class="prose__big">The platform connects a public storefront to a controlled operational core. A guest discovers a program and requests a seat; BI Geek turns that request into an account, a group, a schedule and a learning journey — <strong>without a single spreadsheet</strong>.</p>
+        </div>
+
+        <ol class="flow reveal" aria-label="Enrollment lifecycle">
+          <li><b>Discover</b><p>Browse the public catalog of courses &amp; bootcamps</p></li>
+          <li><b>Request</b><p>Validated enrollment form — no account needed</p></li>
+          <li><b>Confirm</b><p>Admin pipeline: pending → contacted → confirmed</p></li>
+          <li><b>Onboard</b><p>Account created, group assigned, welcome email sent</p></li>
+          <li><b>Learn</b><p>Sessions, resources, attendance &amp; assignments</p></li>
+        </ol>
+
+        <p class="note reveal">A deliberate rule: <strong>no public self-registration.</strong> Student accounts exist only after an admin validates the request — mirroring how the center actually admits people, and keeping the user base clean.</p>
+
+        <div class="duo">
+          <figure class="duo__item reveal">
+            <div class="frame">
+              <div class="frame__bar"><span></span><span></span><span></span><b>training catalog</b></div>
+              <div class="frame__open">
+                <img src="assets/bi-geek/catalog.webp" alt="BI GEEK unified training catalog — course and bootcamp cards with filters" loading="lazy" />
+              </div>
+            </div>
+            <figcaption><b>Unified catalog</b> courses &amp; bootcamps, filterable, admin-managed without touching code</figcaption>
+          </figure>
+          <figure class="duo__item duo__item--push reveal">
+            <div class="frame">
+              <div class="frame__bar"><span></span><span></span><span></span><b>program detail</b></div>
+              <div class="frame__open">
+                <img src="assets/bi-geek/program-detail.webp" alt="BI GEEK bootcamp detail page — objectives, curriculum, duration and enrollment call to action" loading="lazy" />
+              </div>
+            </div>
+            <figcaption><b>Program detail</b> objectives, curriculum and duration — everything needed to decide, one click to enroll</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 · WORKSPACES ============ -->
+    <section class="chapter" id="workspaces">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">03</span>
+        <div><p class="chapter__label">the experience</p><h2>Five roles.<br />Four workspaces.</h2></div>
+      </header>
+
+      <div class="chapter__body">
+        <div class="prose reveal">
+          <p class="prose__big">Everyone sees the same training process from a different angle — so a single generic dashboard was never an option. After login, the platform reads the user's role and routes them to a workspace built for exactly their job.</p>
+        </div>
+
+        <div class="roles reveal" aria-label="Platform roles">
+          <div class="roles__item"><span>guest</span><p>browses the catalog, requests enrollment</p></div>
+          <div class="roles__item"><span>student</span><p>sessions, resources, attendance, submissions</p></div>
+          <div class="roles__item"><span>instructor</span><p>assigned groups, agenda, curriculum, corrections</p></div>
+          <div class="roles__item"><span>admin agent</span><p>catalog, enrollments, groups, sessions, stats</p></div>
+          <div class="roles__item"><span>super admin</span><p>user accounts &amp; roles — nothing else</p></div>
+        </div>
+
+        <p class="note reveal">Access is enforced, not implied: an admin agent runs all training operations but <strong>cannot touch admin or super-admin accounts</strong>, while the super admin manages identities and nothing operational.</p>
+
+        <figure class="wide reveal">
+          <div class="frame">
+            <div class="frame__bar"><span></span><span></span><span></span><b>instructor — weekly agenda</b></div>
+            <div class="frame__open">
+              <img src="assets/bi-geek/agenda.webp" alt="BI GEEK instructor weekly agenda — sessions laid out across the week per cohort" loading="lazy" />
+            </div>
+          </div>
+          <figcaption><b>The instructor's week at a glance</b> — every planned session across active cohorts, synced with Google Calendar</figcaption>
+        </figure>
+
+        <div class="mosaic">
+          <figure class="mosaic__item reveal">
+            <div class="frame">
+              <div class="frame__bar"><span></span><span></span><span></span><b>admin — groups</b></div>
+              <div class="frame__open">
+                <img src="assets/bi-geek/groups.webp" alt="BI GEEK admin group management — cohorts linking programs, schedules, instructors and learners" loading="lazy" />
+              </div>
+            </div>
+            <figcaption><b>Cohorts</b> one group binds a program, a schedule, an instructor and its learners</figcaption>
+          </figure>
+          <figure class="mosaic__item reveal">
+            <div class="frame">
+              <div class="frame__bar"><span></span><span></span><span></span><b>instructor — group space</b></div>
+              <div class="frame__open">
+                <img src="assets/bi-geek/instructor-group.webp" alt="BI GEEK instructor group page — learners, modules, resources and next session in one place" loading="lazy" />
+              </div>
+            </div>
+            <figcaption><b>Group space</b> learners, modules, resources and the next session — the whole teaching context</figcaption>
+          </figure>
+          <figure class="mosaic__item reveal">
+            <div class="frame">
+              <div class="frame__bar"><span></span><span></span><span></span><b>instructor — overview</b></div>
+              <div class="frame__open">
+                <img src="assets/bi-geek/instructor-overview.webp" alt="BI GEEK instructor overview — formations, learners, upcoming sessions and quick actions" loading="lazy" />
+              </div>
+            </div>
+            <figcaption><b>Instructor home</b> active formations, learner counts and this week's sessions</figcaption>
+          </figure>
+          <figure class="mosaic__item reveal">
+            <div class="frame">
+              <div class="frame__bar"><span></span><span></span><span></span><b>student — overview</b></div>
+              <div class="frame__open">
+                <img src="assets/bi-geek/student-overview.webp" alt="BI GEEK student overview — active programs, agenda, notifications and quick actions" loading="lazy" />
+              </div>
+            </div>
+            <figcaption><b>Student home</b> programs, agenda, notifications — the learning path from one place</figcaption>
+          </figure>
+        </div>
+
+        <div class="details">
+          <article class="details__card reveal">
+            <span class="details__idx">a</span>
+            <h3>Sessions that book themselves</h3>
+            <p>Planning a live session creates a real Google Calendar event with an auto-generated <strong>Google Meet room</strong> via the Calendar API. Edits and deletions sync back; students join in one click from their session page — no Google account setup required.</p>
+          </article>
+          <article class="details__card reveal">
+            <span class="details__idx">b</span>
+            <h3>Attendance, flipped</h3>
+            <p>Every morning at <strong>08:00</strong>, a cron job pushes a web notification to each student with a session that day: <em>present online · at the center · not joining · not sure</em>. Instructors see expected attendance before class starts — no more chasing.</p>
+          </article>
+          <article class="details__card reveal">
+            <span class="details__idx">c</span>
+            <h3>Two kinds of proof</h3>
+            <p><strong>Homework</strong> captures production — written answers and file uploads, corrected manually with feedback. <strong>Quizzes</strong> capture understanding — structured questions checked instantly. Together they trace real progress per group.</p>
+          </article>
+          <article class="details__card reveal">
+            <span class="details__idx">d</span>
+            <h3>Signals for the office too</h3>
+            <p>New enrollment requests fire an instant push notification to every admin agent with the applicant's name, program and a deep link into the pipeline — first contact happens in minutes, not days.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 · SYSTEM (dark band) ============ -->
+    <section class="system" id="system">
+      <div class="system__inner">
+        <header class="chapter__head chapter__head--dark reveal">
+          <span class="chapter__num">04</span>
+          <div><p class="chapter__label">the system</p><h2>Boring architecture,<br />on purpose.</h2></div>
+        </header>
+
+        <div class="prose prose--dark reveal">
+          <p class="prose__big">A two-person team shipping a real product in sixteen weeks can't afford accidental complexity. Every layer was chosen to minimize custom plumbing and maximize what actually reaches users.</p>
+        </div>
+
+        <div class="stack reveal" aria-label="System architecture layers">
+          <div class="stack__layer">
+            <p>presentation &amp; application</p>
+            <div><span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Radix UI</span><span>API routes</span></div>
+          </div>
+          <span class="stack__joint" aria-hidden="true"></span>
+          <div class="stack__layer stack__layer--split">
+            <div>
+              <p>data</p>
+              <div><span>PocketBase</span><span>SQLite</span><span>file storage</span><span>11 collections</span></div>
+            </div>
+            <div>
+              <p>integrations</p>
+              <div><span>Google Calendar API</span><span>SMTP email</span><span>Web Push · VAPID</span></div>
+            </div>
+          </div>
+          <span class="stack__joint" aria-hidden="true"></span>
+          <div class="stack__layer">
+            <p>production</p>
+            <div><span>VPS</span><span>Coolify</span><span>HTTPS</span><span>persistent volumes</span><span>backups</span><span>logs</span></div>
+          </div>
+        </div>
+
+        <div class="system__notes">
+          <div class="reveal"><b>PocketBase over a hand-rolled backend</b><p>Auth, role fields, collections, REST APIs and file storage in one deployable service — weeks of boilerplate deleted before it was written.</p></div>
+          <div class="reveal"><b>Server-side secrets, always</b><p>Google credentials, SMTP passwords and VAPID keys live in Coolify environment secrets; nothing sensitive ever ships in the client bundle.</p></div>
+          <div class="reveal"><b>Deployment as a feature</b><p>An entire sprint went to production: container builds, persistent PocketBase volumes, HTTPS, domain, logs and a backup plan — data survives every restart.</p></div>
+        </div>
+
+        <div class="system__stats reveal" aria-label="System figures">
+          <div><strong>30+</strong><span>REST endpoints</span></div>
+          <div><strong>11</strong><span>data collections</span></div>
+          <div><strong>5</strong><span>access-controlled roles</span></div>
+          <div><strong>3</strong><span>external integrations</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 · PROCESS ============ -->
+    <section class="chapter" id="process">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">05</span>
+        <div><p class="chapter__label">the process</p><h2>Sixteen weeks,<br />shipped in slices.</h2></div>
+      </header>
+
+      <div class="chapter__body">
+        <div class="prose reveal">
+          <p>We ran Scrum for real, not for the report: BI Geek's supervisor as Product Owner setting priorities, our academic supervisor as Scrum Master, and a backlog delivered in increments the center could validate against live workflows. Every sprint ended with something usable.</p>
+        </div>
+
+        <ol class="sprints">
+          <li class="reveal"><span class="sprints__tag">sprint 0 · 2 wks</span><div><b>Foundations</b><p>Field analysis of the real workflow, LMS benchmark, UML modeling, data design, access-control matrix, backlog.</p></div></li>
+          <li class="reveal"><span class="sprints__tag">sprint 1 · 4 wks</span><div><b>MVP</b><p>Public site &amp; catalog, validated enrollment form, authentication with role routing, admin catalog CRUD, user management.</p></div></li>
+          <li class="reveal"><span class="sprints__tag">sprint 2 · 4 wks</span><div><b>Operations</b><p>Enrollment-to-account onboarding, groups &amp; instructor assignment, session planning with Google Meet, homework &amp; quizzes.</p></div></li>
+          <li class="reveal"><span class="sprints__tag">sprint 3 · 4 wks</span><div><b>Daily rhythm</b><p>Web-push notifications, the 08:00 attendance check, presence tracking, statistics dashboards.</p></div></li>
+          <li class="reveal"><span class="sprints__tag">sprint 4 · 2 wks</span><div><b>Production</b><p>VPS + Coolify deployment, persistence, HTTPS, backups, log monitoring, validation of every critical workflow.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 06 · OUTCOME ============ -->
+    <section class="chapter chapter--outcome" id="outcome">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">06</span>
+        <div><p class="chapter__label">the outcome</p><h2>Live, validated,<br />and in daily use.</h2></div>
+      </header>
+
+      <div class="chapter__body">
+        <div class="outcome">
+          <div class="prose reveal">
+            <p class="prose__big">Every critical workflow — login across all four roles, enrollment confirmation, Meet-linked session planning, push delivery, data persistence across restarts — <strong>passed production validation</strong>. The platform now runs BI Geek's operations at bi-geek.net.</p>
+            <p>Built with <strong>Ibrahim Zouaoui</strong> under supervision from ISAMM and BI Geek. My side of the work ran end to end: workflow analysis, interface design, full-stack implementation, the Google Calendar / email / push integrations, and the production deployment.</p>
+          </div>
+          <div class="outcome__stats">
+            <div class="reveal"><strong>16</strong><span>weeks from analysis to production</span></div>
+            <div class="reveal"><strong>4</strong><span>role workspaces replacing 6+ tools</span></div>
+            <div class="reveal"><strong>1</strong><span>source of truth for every cohort</span></div>
+            <div class="reveal"><strong>0</strong><span>spreadsheets left in the workflow</span></div>
+          </div>
+        </div>
+
+        <blockquote class="pull reveal">
+          <p>“The most valuable feature isn't on any screen — it's that <em>nobody at BI Geek has to reconcile a spreadsheet anymore.</em>”</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ REPORT CTA ============ -->
+    <section class="cta">
+      <div class="cta__inner reveal">
+        <p class="kicker kicker--dark"><span class="kicker__rule"></span>go deeper</p>
+        <h2>The full build story,<br />all 83 pages of it.</h2>
+        <p>Requirements, benchmark research, UML models, data architecture, sprint-by-sprint implementation, validation and deployment — documented in the final PFE report.</p>
+        <div class="cta__actions">
+          <a href="assets/rapport_pfe.pdf" target="_blank" rel="noopener" class="btn btn--paper">Open the report <span>↗</span></a>
+          <a href="https://bi-geek.net" target="_blank" rel="noopener" class="btn btn--ghost">Visit bi-geek.net <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a href="index.html#work">← back to featured projects</a>
+    <p>BI GEEK case study · Oubay Hamzaoui · 2026</p>
+    <a href="#top" data-to-top>back to top ↑</a>
+  </footer>
+
+  <script src="js/case-study.js"></script>
+</body>
+</html>

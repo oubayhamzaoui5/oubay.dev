@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oubay Hamzaoui — Web Designer & Full-Stack Developer</title>
+  <meta name="description" content="Oubay Hamzaoui — full-stack developer crafting fast, real-time products with React, Next.js and Convex. Available for new projects." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Archivo:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/favicon.png?v=2" type="image/png" />
+</head>
+<body>
+
+  <!-- cursor -->
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- mouse glow -->
+  <div class="glow" aria-hidden="true" data-glow></div>
+
+  <!-- grain -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- header -->
+  <header class="head">
+    <a href="#top" class="head__logo" data-hover>
+      <span class="head__logo-name">oubay<i>.</i>dev</span>
+    </a>
+    <div class="head__right">
+      <nav class="head__nav" aria-label="Primary">
+        <a href="#about" class="flip mono" data-hover><span class="flip__inner"><span>about</span><span>about</span></span></a>
+        <a href="#skills" class="flip mono" data-hover><span class="flip__inner"><span>skills</span><span>skills</span></span></a>
+        <a href="#work" class="flip mono" data-hover><span class="flip__inner"><span>work</span><span>work</span></span></a>
+        <a href="#contact" class="flip mono" data-hover><span class="flip__inner"><span>contact</span><span>contact</span></span></a>
+      </nav>
+      <div class="head__social">
+        <a href="https://github.com/oubayhamzaoui5" target="_blank" rel="noopener" class="head__icon" data-hover aria-label="GitHub profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/oubay-hamzaoui/" target="_blank" rel="noopener" class="head__icon" data-hover aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9H7.12v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="assets/CV.pdf" target="_blank" rel="noopener" class="cvbtn mono" data-hover>
+          download cv
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ 00 · COVER (dark) ============ -->
+    <section class="cover" id="cover" data-section>
+      <canvas class="cover__canvas" data-dots aria-hidden="true"></canvas>
+
+      <div class="cover__content" data-cover-content>
+      
+
+        <h1 class="cover__statement">
+          <span class="cover__line cover__line--intro"><span data-line>HI <span class="cover__wave">👋</span> I AM</span></span>
+          <span class="cover__line cover__line--name"><span data-line>OUBAY HAMZAOUI</span></span>
+          <span class="cover__line cover__line--role"><span data-line>Web Designer &amp; Full-Stack Developer</span></span>
+        </h1>
+
+        <p class="cover__hint mono" data-fade>( click for wave )</p>
+      </div>
+
+      <div class="cover__foot">
+        <p class="cover__index mono" data-fade>©2026 — tunisia · utc+1</p>
+        <div class="cover__scroll mono" data-fade>
+          <span>scroll</span>
+          <span class="cover__scroll-bar"></span>
+        </div>
+        <p class="cover__index mono" data-fade>react · next.js · convex</p>
+      </div>
+    </section>
+
+    <!-- ============ 01 · ABOUT (light) ============ -->
+    <section class="about" id="about" data-section>
+      <div class="about__head">
+        <span class="about__num mono">01</span>
+        <h2 class="about__label mono">about</h2>
+      </div>
+
+      <p class="about__quote" data-quote>
+        It started at ISAMM with one “what if”. It became a craft — interfaces that feel alive, data that moves in real time, products shipped faster with AI.
+      </p>
+
+      <div class="about__grid">
+        <figure class="about__portrait" data-portrait>
+          <img src="assets/hero-avatar.png" alt="Stylized 3D portrait of Oubay Hamzaoui" onerror="this.classList.add('img-missing')" />
+        </figure>
+
+        <div class="about__text">
+          <p data-fade-up>
+            I'm Oubay — a full-stack developer with a licence degree from <strong>ISAMM</strong>. I live in the React ecosystem: <strong>React</strong> and <strong>Next.js</strong> for interfaces, <strong>Convex</strong> for real-time backends.
+          </p>
+          <p data-fade-up>
+            I work AI-first, with hands-on cloud experience — which means I prototype in hours, ship in days, and keep polishing until it feels right.
+          </p>
+          <ul class="about__list mono">
+            <li data-fade-up><span>focus</span>react · next.js · convex</li>
+            <li data-fade-up><span>edge</span>ai-driven workflow</li>
+            <li data-fade-up><span>base</span>tunisia · utc+1 · remote-ready</li>
+          </ul>
+          <a href="assets/CV.pdf" target="_blank" rel="noopener" class="cvbtn cvbtn--about mono" data-hover data-magnetic data-fade-up>
+            download cv
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 · SKILLS (awrs-style icon grid) ============ -->
+    <section class="skills" id="skills" data-section>
+      <div class="skills__inner">
+        <div class="skills__head">
+          <span class="skills__num mono">02</span>
+          <h2 class="skills__label mono">skills</h2>
+        </div>
+
+        <div class="skills__grid" data-skills-grid>
+          <div class="skill-item" style="--skill-color:#E34F26"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">H</span><span class="skill-item__name">HTML</span></div>
+          <div class="skill-item" style="--skill-color:#1572B6"><img src="https://cdn.simpleicons.org/css/1572B6" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">C</span><span class="skill-item__name">CSS</span></div>
+          <div class="skill-item" style="--skill-color:#F7DF1E"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">JS</span><span class="skill-item__name">JavaScript</span></div>
+          <div class="skill-item" style="--skill-color:#3178C6"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">TS</span><span class="skill-item__name">TypeScript</span></div>
+          <div class="skill-item" style="--skill-color:#06B6D4"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">T</span><span class="skill-item__name">Tailwind</span></div>
+          <div class="skill-item" style="--skill-color:#3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">Py</span><span class="skill-item__name">Python</span></div>
+          <div class="skill-item" style="--skill-color:#61DAFB"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">R</span><span class="skill-item__name">React</span></div>
+          <div class="skill-item" style="--skill-color:#0a0f1e"><img src="https://cdn.simpleicons.org/nextdotjs/0a0f1e" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">N</span><span class="skill-item__name">Next.js</span></div>
+          <div class="skill-item" style="--skill-color:#5FA04E"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">N</span><span class="skill-item__name">Node.js</span></div>
+          <div class="skill-item" style="--skill-color:#4169E1"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">Pg</span><span class="skill-item__name">SQL</span></div>
+          <div class="skill-item" style="--skill-color:#EE342F"><img src="https://cdn.simpleicons.org/convex/EE342F" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">Cx</span><span class="skill-item__name">Convex</span></div>
+          <div class="skill-item" style="--skill-color:#FFCA28"><img src="https://cdn.simpleicons.org/firebase/FFCA28" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">Fb</span><span class="skill-item__name">Firebase</span></div>
+          <div class="skill-item" style="--skill-color:#181717"><img src="https://cdn.simpleicons.org/github/181717" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">Gh</span><span class="skill-item__name">Github</span></div>
+          <div class="skill-item" style="--skill-color:#F05032"><img src="https://cdn.simpleicons.org/git/F05032" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">G</span><span class="skill-item__name">Git</span></div>
+          <div class="skill-item" style="--skill-color:#FCC624"><img src="https://cdn.simpleicons.org/linux/FCC624" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">L</span><span class="skill-item__name">Linux</span></div>
+          <div class="skill-item" style="--skill-color:#2496ED"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">D</span><span class="skill-item__name">Docker</span></div>
+          <div class="skill-item skill-item--codex" style="--skill-color:#0a0f1e"><img src="assets/openai.svg" alt="OpenAI logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">Cx</span><span class="skill-item__name">Codex</span></div>
+          <div class="skill-item" style="--skill-color:#D97757"><img src="https://cdn.simpleicons.org/claude/D97757" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" /><span class="skill-item__fb">Cl</span><span class="skill-item__name">Claude Code</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 · FEATURED PROJECTS (awrs-style sticky horizontal) ============ -->
+    <section class="work" id="work" data-section data-work-wrap>
+      <div class="work__sticky">
+        <div class="work__inner">
+          <div class="work__headwrap" data-work-head>
+            <div class="work__head">
+              <span class="work__num mono">03</span>
+              <h2 class="work__label mono">featured projects</h2>
+            </div>
+          </div>
+
+          <div class="work__track" data-work-track>
+
+            <div class="pcard-slot">
+              <a href="bi-geek.html" class="pcard" data-hover style="--pc:#8b0f82">
+                <span class="pcard__rotb" aria-hidden="true"></span>
+                <span class="pcard__glow" aria-hidden="true"></span>
+                <span class="pcard__topline" aria-hidden="true"></span>
+                <div class="pcard__meta">
+                  <span class="pcard__num">01</span><span class="pcard__dash"></span><span class="pcard__type">web platform</span><span class="pcard__dash"></span><span class="pcard__date">2026</span>
+                </div>
+                <div class="pcard__row">
+                  <span class="pcard__logo"><img src="assets/favicon-bigeek.png" alt="" loading="lazy" onerror="this.remove()" /><span class="pcard__logo-fb">B</span></span>
+                  <h3 class="pcard__title">BI GEEK</h3>
+                  <span class="pcard__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+                </div>
+                <p class="pcard__desc">Full online training and learning platform for BI Geek — public catalog, enrollment, role-based dashboards, cohorts, live sessions, assignments, attendance, and notifications.</p>
+                <div class="pcard__media">
+                  <div class="pcard__shot">
+                    <span class="pcard__bar"><i></i><i></i><i></i></span>
+                    <img src="assets/bi-geek/instructor-group.webp" alt="BI GEEK instructor group space — learners, modules, resources and next session" onerror="this.classList.add('img-missing')" />
+                  </div>
+                </div>
+                <div class="pcard__tags"><span>Next.js</span><span>TypeScript</span><span>PocketBase</span><span>Coolify · VPS</span></div>
+                <div class="pcard__bubble" aria-hidden="true" data-bubble>
+                  <svg viewBox="0 0 120 120" class="pcard__bubble-ring"><defs><path id="cp-1" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs><text><textPath href="#cp-1">view case study • view case study • </textPath></text></svg>
+                  <span class="pcard__bubble-eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="pcard-slot">
+              <a href="nexvlyn.html" class="pcard" data-hover style="--pc:#2b59ff">
+                <span class="pcard__rotb" aria-hidden="true"></span>
+                <span class="pcard__glow" aria-hidden="true"></span>
+                <span class="pcard__topline" aria-hidden="true"></span>
+                <div class="pcard__meta">
+                  <span class="pcard__num">02</span><span class="pcard__dash"></span><span class="pcard__type">tech agency</span><span class="pcard__dash"></span><span class="pcard__status">in development</span>
+                </div>
+                <div class="pcard__row">
+                  <span class="pcard__logo"><img src="assets/nexvlyn/logo.jpeg" alt="" loading="lazy" onerror="this.remove()" /><span class="pcard__logo-fb">N</span></span>
+                  <h3 class="pcard__title">Nexvlyn</h3>
+                  <span class="pcard__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+                </div>
+                <p class="pcard__desc">Nexvlyn Tech Agency — websites, SEO &amp; ads, custom software and automation. Still in active development; code is public on GitHub.</p>
+                <div class="pcard__media">
+                  <div class="pcard__shot">
+                    <span class="pcard__bar"><i></i><i></i><i></i></span>
+                    <img src="assets/project-nexvlyn.webp" alt="Nexvlyn tech agency website" onerror="this.classList.add('img-missing')" />
+                  </div>
+                </div>
+                <div class="pcard__tags"><span>Websites</span><span>SEO &amp; Ads</span><span>Custom software</span><span>Automation</span></div>
+                <div class="pcard__bubble" aria-hidden="true" data-bubble>
+                  <svg viewBox="0 0 120 120" class="pcard__bubble-ring"><defs><path id="cp-2" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs><text><textPath href="#cp-2">view case study • view case study • </textPath></text></svg>
+                  <span class="pcard__bubble-eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg></span>
+                </div>
+              </a>
+           
+            </div>
+
+            <div class="pcard-slot">
+              <a href="rushtype.html" class="pcard" data-hover style="--pc:#00e65c">
+                <span class="pcard__rotb" aria-hidden="true"></span>
+                <span class="pcard__glow" aria-hidden="true"></span>
+                <span class="pcard__topline" aria-hidden="true"></span>
+                <div class="pcard__meta">
+                  <span class="pcard__num">03</span><span class="pcard__dash"></span><span class="pcard__type">browser game</span><span class="pcard__dash"></span><span class="pcard__date">2025</span>
+                </div>
+                <div class="pcard__row">
+                  <span class="pcard__logo"><img src="assets/favicon-rushtype.png" alt="" loading="lazy" onerror="this.remove()" /><span class="pcard__logo-fb">R</span></span>
+                  <h3 class="pcard__title">RushType</h3>
+                  <span class="pcard__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+                </div>
+                <p class="pcard__desc">Retro typing game built for speed — race through timed word rounds, protect your combo, and beat your best score.</p>
+                <div class="pcard__media">
+                  <div class="pcard__shot">
+                    <span class="pcard__bar"><i></i><i></i><i></i></span>
+                    <img src="assets/rushtype/s1.png" alt="RushType retro typing game start screen" onerror="this.classList.add('img-missing')" />
+                  </div>
+                </div>
+                <div class="pcard__tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Game logic</span></div>
+                <div class="pcard__bubble" aria-hidden="true" data-bubble>
+                  <svg viewBox="0 0 120 120" class="pcard__bubble-ring"><defs><path id="cp-3" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs><text><textPath href="#cp-3">view case study • view case study • </textPath></text></svg>
+                  <span class="pcard__bubble-eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="pcard-slot">
+              <a href="magic.html" class="pcard" data-hover style="--pc:#0a5d50">
+                <span class="pcard__rotb" aria-hidden="true"></span>
+                <span class="pcard__glow" aria-hidden="true"></span>
+                <span class="pcard__topline" aria-hidden="true"></span>
+                <div class="pcard__meta">
+                  <span class="pcard__num">04</span><span class="pcard__dash"></span><span class="pcard__type">agency website</span><span class="pcard__dash"></span><span class="pcard__date">2026</span>
+                </div>
+                <div class="pcard__row">
+                  <span class="pcard__logo"><img src="assets/favicon-magic.png" alt="" loading="lazy" onerror="this.remove()" /><span class="pcard__logo-fb">M</span></span>
+                  <h3 class="pcard__title">Magic Website</h3>
+                  <span class="pcard__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+                </div>
+                <p class="pcard__desc">Animated website for Magic 360 — a focused showcase for communication, branding, events, outdoor media, and direct WhatsApp conversion.</p>
+                <div class="pcard__media">
+                  <div class="pcard__shot">
+                    <span class="pcard__bar"><i></i><i></i><i></i></span>
+                    <img src="assets/project-magic.png" alt="Magic 360 website screenshot" onerror="this.classList.add('img-missing')" />
+                  </div>
+                </div>
+                <div class="pcard__tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SEO</span></div>
+                <div class="pcard__bubble" aria-hidden="true" data-bubble>
+                  <svg viewBox="0 0 120 120" class="pcard__bubble-ring"><defs><path id="cp-4" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs><text><textPath href="#cp-4">view case study • view case study • </textPath></text></svg>
+                  <span class="pcard__bubble-eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="pcard-slot">
+              <a href="kartaja.html" class="pcard" data-hover style="--pc:#355e3b">
+                <span class="pcard__rotb" aria-hidden="true"></span>
+                <span class="pcard__glow" aria-hidden="true"></span>
+                <span class="pcard__topline" aria-hidden="true"></span>
+                <div class="pcard__meta">
+                  <span class="pcard__num">05</span><span class="pcard__dash"></span><span class="pcard__type">export platform</span><span class="pcard__dash"></span><span class="pcard__date">2025</span>
+                </div>
+                <div class="pcard__row">
+                  <span class="pcard__logo"><img src="assets/favicon-kartaja.ico" alt="" loading="lazy" onerror="this.remove()" /><span class="pcard__logo-fb">K</span></span>
+                  <h3 class="pcard__title">Kartaja Export</h3>
+                  <span class="pcard__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+                </div>
+                <p class="pcard__desc">Multilingual B2B export platform presenting Tunisian olive oil and Deglet Nour dates through detailed product, packaging, and logistics journeys.</p>
+                <div class="pcard__media">
+                  <div class="pcard__shot">
+                    <span class="pcard__bar"><i></i><i></i><i></i></span>
+                    <img src="assets/project-kartaja.png" alt="Kartaja Export website hero" onerror="this.classList.add('img-missing')" />
+                  </div>
+                </div>
+                <div class="pcard__tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Framer Motion</span></div>
+                <div class="pcard__bubble" aria-hidden="true" data-bubble>
+                  <svg viewBox="0 0 120 120" class="pcard__bubble-ring"><defs><path id="cp-5" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs><text><textPath href="#cp-5">view case study • view case study • </textPath></text></svg>
+                  <span class="pcard__bubble-eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="pcard-slot">
+              <a href="#contact" class="ctacard" data-hover>
+                <span class="ctacard__topline" aria-hidden="true"></span>
+                <span class="ctacard__gridbg" aria-hidden="true"></span>
+                <span class="ctacard__floor" aria-hidden="true"></span>
+                <div class="ctacard__content">
+                  <div class="ctacard__iconwrap">
+                    <span class="ctacard__ring" aria-hidden="true"></span>
+                    <span class="ctacard__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"/></svg></span>
+                  </div>
+                  <div class="ctacard__text">
+                    <h3>Have a project?</h3>
+                    <p>Let's build it together</p>
+                  </div>
+                  <span class="ctacard__btn">get in touch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="work__spacer" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 · CONTACT (blue, no form) ============ -->
+    <section class="contact" id="contact" data-section>
+      <div class="contact__inner">
+        <p class="contact__kicker mono" data-fade-up>04 — contact</p>
+
+        <h2 class="contact__title">
+          <span class="contact__line"><span data-line>Let's build</span></span>
+          <span class="contact__line contact__line--outline"><span data-line>together.</span></span>
+        </h2>
+
+        <div class="contact__layout">
+          <a href="https://wa.me/21628091840" target="_blank" rel="noopener" class="orbit" data-magnetic data-hover aria-label="Say hello to Oubay on WhatsApp">
+            <svg class="orbit__ring" viewBox="0 0 100 100" aria-hidden="true">
+              <defs>
+                <path id="orbit-circle" d="M 50,50 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0" />
+              </defs>
+              <text>
+                <textPath href="#orbit-circle">whatsapp — say hello — whatsapp — say hello —</textPath>
+              </text>
+            </svg>
+            <span class="orbit__arrow">↗</span>
+          </a>
+
+          <div class="contact__links">
+            <a href="mailto:oubayhamzaoui5@gmail.com" class="clink" data-hover data-fade-up>
+              <span class="clink__label mono">
+                <img class="clink__icon" src="https://cdn.simpleicons.org/gmail/EA4335" alt="" aria-hidden="true" loading="lazy" />
+                email
+              </span>
+              <span class="clink__value">oubayhamzaoui5@gmail.com</span>
+              <span class="clink__arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.instagram.com/oubay_hamzaoui/" target="_blank" rel="noopener" class="clink" data-hover data-fade-up>
+              <span class="clink__label mono">
+                <img class="clink__icon" src="https://cdn.simpleicons.org/instagram/E4405F" alt="" aria-hidden="true" loading="lazy" />
+                instagram
+              </span>
+              <span class="clink__value">instagram.com/oubay_hamzaoui</span>
+              <span class="clink__arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/oubay-hamzaoui/" target="_blank" rel="noopener" class="clink" data-hover data-fade-up>
+              <span class="clink__label mono">
+                <svg class="clink__icon" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9H7.12v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                linkedin
+              </span>
+              <span class="clink__value">linkedin.com/in/oubay-hamzaoui</span>
+              <span class="clink__arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://wa.me/21628091840" target="_blank" rel="noopener" class="clink" data-hover data-fade-up>
+              <span class="clink__label mono">
+                <img class="clink__icon" src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" aria-hidden="true" loading="lazy" />
+                whatsapp
+              </span>
+              <span class="clink__value">+216 28 091 840</span>
+              <span class="clink__arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <p class="footer__legal mono">©2026 oubay hamzaoui — built with gsap &amp; care</p>
+          <div class="footer__links mono">
+            <a href="assets/CV.pdf" class="flip" data-hover target="_blank" rel="noopener"><span class="flip__inner"><span>cv.pdf</span><span>cv.pdf</span></span></a>
+            <a href="#top" class="flip" data-hover><span class="flip__inner"><span>back to top ↑</span><span>back to top ↑</span></span></a>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ case study overlay ============ -->
+  <div class="study" data-study aria-hidden="true">
+    <div class="study__backdrop" data-study-close></div>
+    <article class="study__panel" role="dialog" aria-modal="true" data-lenis-prevent>
+      <button class="study__close" data-study-close data-hover aria-label="Close case study">✕</button>
+
+      <header class="study__hero" data-study-hero>
+        <span class="study__logo" data-study-logo>Sy</span>
+        <div>
+          <h3 class="study__title" data-study-title>—</h3>
+          <p class="study__tagline" data-study-tagline>—</p>
+        </div>
+      </header>
+
+      <div class="study__body">
+        <figure class="study__figure">
+          <img src="" alt="Project screenshot" data-study-img onerror="this.classList.add('img-missing')" />
+        </figure>
+
+        <div class="study__stats" data-study-stats></div>
+
+        <h4 class="study__sub mono">overview</h4>
+        <p class="study__desc" data-study-desc>—</p>
+
+        <h4 class="study__sub mono">key features</h4>
+        <ul class="study__features" data-study-features></ul>
+
+        <h4 class="study__sub mono">stack</h4>
+        <div class="study__tech" data-study-tech></div>
+
+        <!-- TODO: swap with real live/repo links per project -->
+        <div class="study__links">
+          <a href="#" class="study__link mono" data-study-live data-hover>visit live ↗</a>
+          <a href="#" class="study__link mono" data-study-repo data-hover>github repo ↗</a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- GSAP + plugins (free since 3.13) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

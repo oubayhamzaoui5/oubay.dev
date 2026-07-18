@@ -1,0 +1,115 @@
+============================================================
+CHATGPT IMAGE 2 — PROMPTS FOR PORTFOLIO IMAGES
+Oubay Hamzaoui — portfolio (blueprint-tech / blue theme)
+============================================================
+
+HOW TO USE
+- Generate each image with the exact prompt below.
+- Save with the exact filename into the /assets folder.
+- Keep the shared style line in every prompt so all images match.
+- If a result looks off, regenerate; do not change the palette values.
+
+SHARED STYLE (already embedded in each prompt):
+Soft 3D clay / Pixar-like render, matte materials, light icy
+blue background (#EEF1F6), electric blue (#2B59FF) and cyan
+(#00C2FF) accents, minimal accents only (blue family), soft studio
+lighting, subtle shadows, playful tech vibe, premium, no text.
+
+------------------------------------------------------------
+1) HERO AVATAR — assets/hero-avatar.png  (portrait 3:4)
+   ⚠ UPLOAD YOUR PHOTO FIRST, then paste this prompt.
+   Best input: clear front-facing photo, good lighting,
+   shoulders visible, neutral background if possible.
+------------------------------------------------------------
+Transform the person in the uploaded photo into a stylized
+3D character portrait, soft clay / Pixar-like render.
+Keep a clear resemblance: preserve my face shape, hairstyle,
+skin tone, eyebrows, eyes and overall vibe — but rendered as
+a friendly 3D cartoon character, not photorealistic.
+Matte skin and fabric materials, wearing an electric blue
+(#2B59FF) hoodie, confident playful smile, arms crossed,
+chest-up framing, centered composition, plain light icy blue
+background (#EEF1F6), a few small floating holographic cyan
+(#00C2FF) UI shapes around me (cubes, brackets, cursor
+arrow), soft diffused studio lighting from the upper left,
+gentle contact shadow, playful tech vibe, high detail,
+no text, no logo, portrait orientation 3:4.
+
+If the resemblance is weak, follow up with:
+"Make it look more like the person in the photo — same face
+proportions and hairstyle, keep the 3D clay style."
+
+------------------------------------------------------------
+2) ABOUT WORKSPACE — assets/about-desk.png  (landscape 4:3)
+------------------------------------------------------------
+An isometric stylized 3D illustration of a cozy tech
+developer workspace, soft clay render, matte materials:
+a desk with a laptop showing an abstract code editor
+(colored blocks, no readable text), dual monitor, a small
+robot toy, a coffee mug, floating holographic UI cards and
+a small glowing cloud icon above the desk, light icy blue
+background (#EEF1F6), electric blue (#2B59FF) and cyan
+(#00C2FF) accent objects, one small yellow (#FFC53D) detail,
+soft studio lighting, gentle shadows, playful tech vibe,
+no readable text, landscape 4:3.
+
+------------------------------------------------------------
+3) PROJECT — BI GEEK — assets/project-bigeek.png
+   ⚠ NO AI IMAGE NEEDED — real project, live at bi-geek.net.
+   Take a clean browser screenshot of the bi-geek.net home
+   page (or the dashboard) at ~1600px wide, crop to 16:9,
+   save as assets/project-bigeek.png.
+------------------------------------------------------------
+
+------------------------------------------------------------
+4) PROJECT — PROMPTFOLIO — assets/project-promptfolio.png  (4:3)
+------------------------------------------------------------
+A stylized 3D render of a floating library of glowing prompt
+cards, soft clay style: stacked rounded cards with abstract
+sparkle icons, one card highlighted and lifted with a cyan
+(#00C2FF) glow, a small magnifying glass floating nearby,
+light icy blue background (#EEF1F6), electric blue (#2B59FF)
+accents, matte materials, soft studio lighting, gentle
+shadows, playful tech vibe, no readable text, landscape 4:3.
+
+------------------------------------------------------------
+5) PROJECT — MENUI — assets/project-menui.png  (4:3)
+------------------------------------------------------------
+A stylized 3D render of a smartphone standing upright showing
+an abstract restaurant menu interface (rounded food photo
+placeholders and colored bars, no readable text), next to it
+a small table-tent card with a QR code pattern, a stylized
+3D plate with food beside them, light icy blue background
+(#EEF1F6), electric blue (#2B59FF) and cyan (#00C2FF)
+accents, one yellow (#FFC53D) detail, soft clay matte
+materials, soft studio lighting, playful tech vibe,
+no readable text, landscape 4:3.
+
+------------------------------------------------------------
+6) PROJECT — CLOUDMARK — assets/project-cloudmark.png  (4:3)
+------------------------------------------------------------
+A stylized 3D render of a soft matte cloud floating above a
+grid of rounded bookmark cards, thin cyan (#00C2FF) light
+beams connecting the cloud to the cards, small tag icons
+attaching themselves to cards automatically, light icy blue
+background (#EEF1F6), electric blue (#2B59FF) accents, one
+yellow (#FFC53D) tag, soft clay materials, soft studio
+lighting, gentle shadows, playful tech vibe, no readable
+text, landscape 4:3.
+
+------------------------------------------------------------
+7) FAVICON — assets/favicon.png  (square 1:1)
+------------------------------------------------------------
+A minimal 3D monogram of the letters "OH" in a soft clay
+style, electric blue (#2B59FF) letters with a subtle cyan
+(#00C2FF) glow on a light icy blue (#EEF1F6) rounded square
+background, matte material, soft studio lighting, centered,
+simple and readable at small sizes, square 1:1.
+
+============================================================
+NOTES
+- Portfolio works without images: each slot has a styled
+  gradient fallback until you drop the files in /assets.
+- Recommended export: PNG, hero at least 1024x1365,
+  projects at least 1200x900, favicon 512x512.
+============================================================

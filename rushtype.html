@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RushType — Mini Case Study — Oubay Hamzaoui</title>
+  <meta name="description" content="Mini case study: RushType — a retro neon-pixel typing game built with vanilla HTML, CSS and JavaScript by Oubay Hamzaoui." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Archivo:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/case-study-editorial.css" />
+  <link rel="icon" href="assets/favicon.png?v=2" type="image/png" />
+  <script>document.documentElement.classList.add("has-js");</script>
+</head>
+<body>
+  <div class="progress" data-case-progress aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="index.html#work" class="nav__brand" aria-label="Back to Oubay's portfolio">oubay<i>.</i>dev</a>
+    <nav class="nav__links" aria-label="Case study chapters">
+      <a href="#game">game</a>
+      <a href="#build">build</a>
+    </nav>
+    <a href="https://oubayhamzaoui5.github.io/RushType/" target="_blank" rel="noopener" class="nav__live"><span class="nav__pulse" aria-hidden="true"></span>play game</a>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="kicker reveal"><span class="kicker__rule"></span>mini case study · browser game · 2025</p>
+
+        <h1 class="hero__title">
+          <span class="reveal d1">Type fast,</span>
+          <span class="reveal d2">chain <em>combos</em><i>.</i></span>
+        </h1>
+
+        <div class="hero__row reveal d3">
+          <p class="hero__lede">RushType is a neon-pixel typing sprint: 30-second rounds where accuracy builds a score multiplier and one wrong letter breaks the combo. No framework, no build step — it runs straight in the browser.</p>
+          <div class="hero__cta">
+            <a href="https://oubayhamzaoui5.github.io/RushType/" target="_blank" rel="noopener" class="btn btn--ink">Play RushType <span>↗</span></a>
+            <a href="https://github.com/oubayhamzaoui5/RushType" target="_blank" rel="noopener" class="btn btn--line">Source on GitHub <span>↗</span></a>
+          </div>
+        </div>
+
+        <dl class="hero__meta reveal d4">
+          <div><dt>format</dt><dd>Typing game</dd></div>
+          <div><dt>input</dt><dd>Keyboard</dd></div>
+          <div><dt>stack</dt><dd>HTML · CSS · vanilla JS</dd></div>
+          <div><dt>status</dt><dd class="hero__status"><span></span>playable now</dd></div>
+        </dl>
+      </div>
+
+      <figure class="hero__shot reveal d5">
+        <div class="frame">
+          <div class="frame__bar"><span></span><span></span><span></span><b>oubayhamzaoui5.github.io/RushType</b></div>
+          <div class="frame__open">
+            <img src="assets/rushtype/s1.png" alt="RushType start screen with difficulty selection" />
+          </div>
+        </div>
+        <figcaption>The start screen — pick a difficulty, then type START to begin.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ 01 · GAME ============ -->
+    <section class="chapter" id="game">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">01</span>
+        <div><p class="chapter__label">the game</p><h2>Choose. Type.<br />Chain. Repeat.</h2></div>
+      </header>
+
+      <div class="chapter__body">
+        <div class="prose reveal">
+          <p class="prose__big">Three word pools set the difficulty. Every perfect word adds <strong>ten points times the active combo</strong>; one incorrect character resets momentum. When the timer hits zero, the round becomes a new score to chase.</p>
+        </div>
+
+        <ol class="flow reveal" aria-label="Game loop">
+          <li><b>Choose</b><p>Easy (4 letters), medium (6–7) or hard (8+)</p></li>
+          <li><b>Start</b><p>The instruction is the tutorial: type START</p></li>
+          <li><b>Chain</b><p>Perfect words grow the live multiplier</p></li>
+          <li><b>Retry</b><p>Beat the saved record for that difficulty</p></li>
+        </ol>
+
+        <p class="note reveal">The interface removes everything not needed mid-round: word, time, score, multiplier. <strong>Green confirms, red exposes a miss</strong> — readable at full typing speed.</p>
+
+        <div class="duo">
+          <figure class="duo__item reveal">
+            <div class="frame">
+              <div class="frame__bar"><span></span><span></span><span></span><b>active round · medium</b></div>
+              <div class="frame__open">
+                <img src="assets/rushtype/s2.png" alt="RushType active game round showing a partially typed word, timer, score, and multiplier" loading="lazy" />
+              </div>
+            </div>
+            <figcaption><b>Active round</b> letter-level feedback keeps the current state readable</figcaption>
+          </figure>
+          <figure class="duo__item duo__item--push reveal">
+            <div class="frame">
+              <div class="frame__bar"><span></span><span></span><span></span><b>round complete</b></div>
+              <div class="frame__open">
+                <img src="assets/rushtype/s3.png" alt="RushType game over screen with final score and home button" loading="lazy" />
+              </div>
+            </div>
+            <figcaption><b>Round complete</b> final score and one clear route back into the loop</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 · BUILD ============ -->
+    <section class="chapter" id="build">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">02</span>
+        <div><p class="chapter__label">the build</p><h2>Small stack,<br />complete game state.</h2></div>
+      </header>
+
+      <div class="chapter__body">
+        <div class="outcome">
+          <div class="prose reveal">
+            <p class="prose__big"><strong>Native browser APIs only.</strong> JavaScript drives the finite game loop: keyboard events, randomized word pools, combo scoring, timer cleanup, and per-difficulty LocalStorage records.</p>
+            <p>I designed the pixel-neon interface and implemented the whole loop — difficulty selection, letter-level accuracy feedback, multiplier scoring, timing and restart flow — shipped as static files on GitHub Pages.</p>
+          </div>
+          <div class="outcome__stats">
+            <div class="reveal"><strong>30s</strong><span>focused rounds</span></div>
+            <div class="reveal"><strong>3</strong><span>difficulty levels with saved records</span></div>
+            <div class="reveal"><strong>0</strong><span>runtime dependencies</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta">
+      <div class="cta__inner reveal">
+        <p class="kicker kicker--dark"><span class="kicker__rule"></span>ready player one</p>
+        <h2>Play a round,<br />read the code.</h2>
+        <p>Try to beat your own record in the browser, then inspect the game state, word pools and multiplier logic on GitHub.</p>
+        <div class="cta__actions">
+          <a href="https://oubayhamzaoui5.github.io/RushType/" target="_blank" rel="noopener" class="btn btn--paper">Play RushType <span>↗</span></a>
+          <a href="https://github.com/oubayhamzaoui5/RushType" target="_blank" rel="noopener" class="btn btn--ghost">View GitHub repository <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a href="index.html#work">← back to featured projects</a>
+    <p>RushType mini case study · Oubay Hamzaoui · 2025</p>
+    <a href="#top" data-to-top>back to top ↑</a>
+  </footer>
+
+  <script src="js/case-study.js"></script>
+</body>
+</html>

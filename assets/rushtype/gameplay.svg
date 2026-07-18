@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <filter id="g"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1280" height="720" fill="#101010"/><rect width="1280" height="720" fill="url(#s)"/>
+  <text x="42" y="62" fill="#eee" font-family="'Courier New',monospace" font-size="23" font-weight="900">TIME: 19s</text>
+  <text x="1238" y="62" fill="#eee" font-family="'Courier New',monospace" font-size="23" font-weight="900" text-anchor="end">BEST SCORE: 120</text>
+  <g font-family="'Courier New',monospace" font-size="98" font-weight="900" text-anchor="middle" filter="url(#g)">
+    <text x="640" y="385" fill="#f2f2f2" letter-spacing="10">VELOCITY</text>
+    <text x="438" y="385" fill="#00ff5a" letter-spacing="10">VEL</text>
+  </g>
+  <text x="640" y="600" fill="#f2f2f2" font-family="'Courier New',monospace" font-size="54" font-weight="900" text-anchor="middle" filter="url(#g)">SCORE: 90</text>
+  <text x="850" y="600" fill="#00ff5a" font-family="'Courier New',monospace" font-size="30" font-weight="900" filter="url(#g)">x4</text>
+</svg>

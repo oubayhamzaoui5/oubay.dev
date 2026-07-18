@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <filter id="r"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="w"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1280" height="720" fill="#101010"/><rect width="1280" height="720" fill="url(#s)"/>
+  <text x="640" y="235" fill="#ff2424" font-family="'Courier New',monospace" font-size="90" font-weight="900" text-anchor="middle" filter="url(#r)">GAME OVER</text>
+  <text x="640" y="365" fill="#fff" font-family="'Courier New',monospace" font-size="52" font-weight="900" text-anchor="middle" filter="url(#w)">SCORE: 130</text>
+  <rect x="515" y="475" width="250" height="95" fill="none" stroke="#fff" stroke-width="5" filter="url(#w)"/>
+  <text x="640" y="535" fill="#fff" font-family="'Courier New',monospace" font-size="30" font-weight="900" text-anchor="middle">HOME</text>
+</svg>
